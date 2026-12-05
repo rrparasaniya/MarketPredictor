@@ -1,0 +1,112 @@
+{
+  "model": {
+    "days": 3785,
+    "total_return": -0.849860523029402,
+    "cagr": -0.11860175084546076,
+    "ann_vol": 0.1123576432167835,
+    "sharpe_idle_cash_0": -1.6456391686939307,
+    "sharpe_idle_cash_rf": -1.0671293482753175,
+    "max_drawdown": -0.8527719787704275,
+    "n_trades": 2728,
+    "exposure": 0.7207397622192867,
+    "long_share": 0.657991202346041,
+    "hit_rate": 0.45784457478005863,
+    "avg_trade_bps": -6.601470123529022
+  },
+  "model_gross": {
+    "days": 3785,
+    "total_return": -0.3792046234936651,
+    "cagr": -0.031243121169658994,
+    "ann_vol": 0.11228574761731192,
+    "sharpe_idle_cash_0": -0.8054275149616573,
+    "sharpe_idle_cash_rf": -0.22654727967542504,
+    "max_drawdown": -0.49784141458543996,
+    "n_trades": 2728,
+    "exposure": 0.7207397622192867,
+    "long_share": 0.657991202346041,
+    "hit_rate": 0.49523460410557185,
+    "avg_trade_bps": -1.4005688521484045
+  },
+  "baseline_always_up": {
+    "days": 3785,
+    "total_return": 0.0,
+    "cagr": 0.0,
+    "ann_vol": 0.0,
+    "sharpe_idle_cash_0": NaN,
+    "sharpe_idle_cash_rf": NaN,
+    "max_drawdown": 0.0,
+    "n_trades": 0,
+    "exposure": 0.0,
+    "long_share": 0.0,
+    "hit_rate": NaN,
+    "avg_trade_bps": NaN
+  },
+  "baseline_previous_day": {
+    "days": 3785,
+    "total_return": -0.44380447151899927,
+    "cagr": -0.03830445714925845,
+    "ann_vol": 0.044420120053493606,
+    "sharpe_idle_cash_0": -2.320179278043923,
+    "sharpe_idle_cash_rf": -0.856878415242949,
+    "max_drawdown": -0.4772514742575499,
+    "n_trades": 700,
+    "exposure": 0.18494055482166447,
+    "long_share": 1.0,
+    "hit_rate": 0.43857142857142856,
+    "avg_trade_bps": -8.16706917567708
+  },
+  "baseline_ema_20_50": {
+    "days": 3785,
+    "total_return": 0.0,
+    "cagr": 0.0,
+    "ann_vol": 0.0,
+    "sharpe_idle_cash_0": NaN,
+    "sharpe_idle_cash_rf": NaN,
+    "max_drawdown": 0.0,
+    "n_trades": 0,
+    "exposure": 0.0,
+    "long_share": 0.0,
+    "hit_rate": NaN,
+    "avg_trade_bps": NaN
+  },
+  "always_long_intraday": {
+    "days": 3785,
+    "total_return": -0.9871317172064934,
+    "cagr": -0.2515987081599671,
+    "ann_vol": 0.13449592773436042,
+    "sharpe_idle_cash_0": -2.569630304633239,
+    "sharpe_idle_cash_rf": -2.0863442966852523,
+    "max_drawdown": -0.9883243540394732,
+    "n_trades": 3785,
+    "exposure": 1.0,
+    "long_share": 1.0,
+    "hit_rate": 0.43830911492734476,
+    "avg_trade_bps": -11.135111577618042
+  },
+  "buy_and_hold": {
+    "days": 3785,
+    "total_return": 3.673345326378552,
+    "cagr": 0.10811003068548186,
+    "ann_vol": 0.16350525441123953,
+    "sharpe_idle_cash_0": 0.3125987274279199,
+    "sharpe_idle_cash_rf": 0.7101394684521535,
+    "max_drawdown": -0.38439852452742096
+  },
+  "model_prev_close_entry": {
+    "days": 3785,
+    "total_return": 506.72854216897457,
+    "cagr": 0.5140393472638536,
+    "ann_vol": 0.1346650164024439,
+    "sharpe_idle_cash_0": 2.6669355408266773,
+    "sharpe_idle_cash_rf": 3.1496147231151848,
+    "max_drawdown": -0.1816290367947886,
+    "n_trades": 2728,
+    "exposure": 0.7207397622192867,
+    "long_share": 0.657991202346041,
+    "hit_rate": 0.6110703812316716,
+    "avg_trade_bps": 23.352490136875062
+  },
+  "warnings": [
+    "The model strategy loses money after costs over the test period."
+  ]
+}

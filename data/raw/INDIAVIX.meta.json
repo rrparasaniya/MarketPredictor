@@ -1,0 +1,6 @@
+{
+  "ticker": "^INDIAVIX",
+  "source": "yfinance",
+  "fetched_at": "2026-12-05T19:07:00.443798+05:30",
+  "rows": 4595
+}
