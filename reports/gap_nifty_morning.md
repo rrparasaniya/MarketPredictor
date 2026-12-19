@@ -1,0 +1,64 @@
+## Gap up: nifty (morning run)
+
+Out-of-sample 2014-01-29 to 2026-12-18: 3164 sessions, 51 walk-forward folds. Up-rate 0.429.
+
+| model | n | accuracy | precision | recall | roc_auc | brier | log_loss | ece |
+|---|---|---|---|---|---|---|---|---|
+| model_logistic | 3164 | 0.686 | 0.638 | 0.621 | 0.746 | 0.202 | 0.592 | 0.032 |
+| model_lightgbm | 3164 | 0.696 | 0.654 | 0.616 | 0.745 | 0.202 | 0.591 | 0.029 |
+| baseline_base_rate | 3164 | 0.571 | 0.000 | 0.000 | 0.495 | 0.245 | 0.684 | 0.002 |
+| baseline_previous_gap | 3164 | 0.571 | 0.000 | 0.000 | 0.490 | 0.245 | 0.684 | 0.004 |
+| baseline_us_overnight | 3164 | 0.651 | 0.574 | 0.726 | 0.653 | 0.221 | 0.632 | 0.009 |
+
+Best baseline (log loss): `baseline_us_overnight`. Clearly beats it (paired log-loss gain, t-stat): `model_logistic`=yes (+0.0407, t=6.11), `model_lightgbm`=yes (+0.0419, t=7.12)
+
+### Accuracy / ROC-AUC by regime and event
+
+| subset | n | model_logistic | model_lightgbm | baseline_base_rate | baseline_previous_gap | baseline_us_overnight |
+|---|---|---|---|---|---|---|
+| vix_low | 711 | 0.678 / 0.732 | 0.684 / 0.718 | 0.644 / 0.489 | 0.644 / 0.489 | 0.601 / 0.630 |
+| vix_normal | 1925 | 0.698 / 0.753 | 0.714 / 0.754 | 0.578 / 0.493 | 0.578 / 0.486 | 0.667 / 0.668 |
+| vix_high | 528 | 0.655 / 0.701 | 0.648 / 0.709 | 0.451 / 0.505 | 0.451 / 0.484 | 0.663 / 0.652 |
+| is_expiry | 471 | 0.726 / 0.784 | 0.730 / 0.787 | 0.624 / 0.558 | 0.624 / 0.544 | 0.673 / 0.718 |
+| not_is_expiry | 2693 | 0.680 / 0.739 | 0.690 / 0.738 | 0.562 / 0.490 | 0.562 / 0.487 | 0.648 / 0.645 |
+| is_monthly_expiry | 155 | 0.710 / 0.744 | 0.716 / 0.765 | 0.690 / 0.555 | 0.690 / 0.520 | 0.645 / 0.678 |
+| not_is_monthly_expiry | 3009 | 0.685 / 0.745 | 0.695 / 0.744 | 0.565 / 0.492 | 0.565 / 0.489 | 0.652 / 0.651 |
+| is_rbi_policy | 25 | 0.880 / 0.849 | 0.800 / 0.849 | 0.720 / 0.746 | 0.720 / 0.575 | 0.680 / 0.734 |
+| not_is_rbi_policy | 961 | 0.724 / 0.789 | 0.741 / 0.784 | 0.615 / 0.557 | 0.615 / 0.551 | 0.670 / 0.701 |
+| is_union_budget | 15 | 0.333 / 0.500 | 0.467 / 0.589 | 0.467 / 0.643 | 0.467 / 0.536 | 0.467 / 0.536 |
+| not_is_union_budget | 3149 | 0.688 / 0.747 | 0.697 / 0.746 | 0.572 / 0.494 | 0.572 / 0.490 | 0.652 / 0.653 |
+| is_election_results | 3 | — | — | — | — | — |
+| not_is_election_results | 3161 | 0.687 / 0.747 | 0.697 / 0.746 | 0.572 / 0.495 | 0.572 / 0.491 | 0.652 / 0.654 |
+
+## Gap down: nifty (morning run)
+
+Out-of-sample 2014-01-29 to 2026-12-18: 3164 sessions, 51 walk-forward folds. Up-rate 0.185.
+
+| model | n | accuracy | precision | recall | roc_auc | brier | log_loss | ece |
+|---|---|---|---|---|---|---|---|---|
+| model_logistic | 3164 | 0.836 | 0.644 | 0.248 | 0.781 | 0.121 | 0.398 | 0.020 |
+| model_lightgbm | 3164 | 0.834 | 0.604 | 0.297 | 0.781 | 0.121 | 0.394 | 0.026 |
+| baseline_base_rate | 3164 | 0.815 | 0.000 | 0.000 | 0.442 | 0.153 | 0.485 | 0.037 |
+| baseline_previous_gap | 3164 | 0.815 | 0.000 | 0.000 | 0.470 | 0.153 | 0.485 | 0.030 |
+| baseline_us_overnight | 3164 | 0.815 | 0.000 | 0.000 | 0.671 | 0.139 | 0.437 | 0.029 |
+
+Best baseline (log loss): `baseline_us_overnight`. Clearly beats it (paired log-loss gain, t-stat): `model_logistic`=yes (+0.0392, t=5.64), `model_lightgbm`=yes (+0.0432, t=7.10)
+
+### Accuracy / ROC-AUC by regime and event
+
+| subset | n | model_logistic | model_lightgbm | baseline_base_rate | baseline_previous_gap | baseline_us_overnight |
+|---|---|---|---|---|---|---|
+| vix_low | 711 | 0.869 / 0.769 | 0.866 / 0.765 | 0.851 / 0.433 | 0.851 / 0.454 | 0.851 / 0.651 |
+| vix_normal | 1925 | 0.831 / 0.788 | 0.828 / 0.786 | 0.811 / 0.461 | 0.811 / 0.485 | 0.811 / 0.680 |
+| vix_high | 528 | 0.807 / 0.767 | 0.814 / 0.769 | 0.780 / 0.389 | 0.780 / 0.413 | 0.780 / 0.659 |
+| is_expiry | 471 | 0.820 / 0.802 | 0.843 / 0.804 | 0.788 / 0.469 | 0.788 / 0.479 | 0.788 / 0.690 |
+| not_is_expiry | 2693 | 0.838 / 0.777 | 0.833 / 0.777 | 0.820 / 0.443 | 0.820 / 0.473 | 0.820 / 0.669 |
+| is_monthly_expiry | 155 | 0.858 / 0.871 | 0.890 / 0.849 | 0.826 / 0.435 | 0.826 / 0.448 | 0.826 / 0.657 |
+| not_is_monthly_expiry | 3009 | 0.834 / 0.777 | 0.831 / 0.778 | 0.815 / 0.442 | 0.815 / 0.471 | 0.815 / 0.671 |
+| is_rbi_policy | 25 | 0.920 / 0.717 | 0.840 / 0.870 | 0.920 / 0.315 | 0.920 / 0.120 | 0.920 / 0.554 |
+| not_is_rbi_policy | 961 | 0.824 / 0.801 | 0.839 / 0.807 | 0.786 / 0.424 | 0.786 / 0.473 | 0.786 / 0.677 |
+| is_union_budget | 15 | 0.933 / 0.714 | 0.867 / 0.929 | 0.933 / 0.071 | 0.933 / 0.000 | 0.933 / 0.571 |
+| not_is_union_budget | 3149 | 0.835 / 0.782 | 0.834 / 0.781 | 0.815 / 0.443 | 0.815 / 0.471 | 0.815 / 0.671 |
+| is_election_results | 3 | — | — | — | — | — |
+| not_is_election_results | 3161 | 0.836 / 0.783 | 0.835 / 0.782 | 0.815 / 0.442 | 0.815 / 0.470 | 0.815 / 0.672 |
+

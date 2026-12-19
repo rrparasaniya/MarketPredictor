@@ -1,0 +1,6 @@
+{
+  "ticker": "^HSI",
+  "source": "yfinance",
+  "fetched_at": "2026-12-19T15:44:19.523229+05:30",
+  "rows": 4630
+}
