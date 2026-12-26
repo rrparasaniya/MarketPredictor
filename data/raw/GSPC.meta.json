@@ -1,0 +1,6 @@
+{
+  "ticker": "^GSPC",
+  "source": "yfinance",
+  "fetched_at": "2026-12-26T16:41:54.548155+05:30",
+  "rows": 4735
+}
