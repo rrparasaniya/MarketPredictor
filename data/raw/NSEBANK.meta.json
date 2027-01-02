@@ -1,0 +1,6 @@
+{
+  "ticker": "^NSEBANK",
+  "source": "yfinance",
+  "fetched_at": "2027-01-02T17:11:01.709174+05:30",
+  "rows": 4631
+}

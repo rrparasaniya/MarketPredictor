@@ -1,0 +1,6 @@
+{
+  "ticker": "^IXIC",
+  "source": "yfinance",
+  "fetched_at": "2027-01-02T17:11:03.578156+05:30",
+  "rows": 4739
+}
